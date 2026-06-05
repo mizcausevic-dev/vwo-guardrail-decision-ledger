@@ -1,0 +1,23 @@
+{
+  "name": "vwo-guardrail-decision-ledger",
+  "version": "1.0.0",
+  "description": "VWO Guardrail Decision Ledger turns VWO signals into board-ready risk, savings, and investment decisions.",
+  "type": "module",
+  "license": "MIT",
+  "author": "mizcausevic-dev",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/mizcausevic-dev/vwo-guardrail-decision-ledger.git"
+  },
+  "keywords": ["vwo","experiment-governance","kinetic-gain","executive-intelligence","risk-scoring"],
+  "bin": {
+    "vwo-guardrail-decision-ledger": "src/cli.js"
+  },
+  "scripts": {
+    "start": "node src/cli.js",
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
